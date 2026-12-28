@@ -1,0 +1,21 @@
+[project]
+name = "json-practice-01"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Jawad Ahmed", email = "144881314+jaawad81@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ijson>=3.6.0",
+    "pandas>=3.1.2",
+    "pydantic[email]>=2.14.4",
+]
+
+[project.scripts]
+json-practice-01 = "json_practice_01:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"

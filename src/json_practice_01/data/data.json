@@ -1,0 +1,148 @@
+{
+  "metadata": {
+    "source_system": "Hospital_Management_System",
+    "organisation_code": "RHM001",
+    "dataset": "patient_appointments",
+    "schema_version": "1.2",
+    "extraction_timestamp": "2026-12-23T08:30:00Z",
+    "batch_id": "BATCH_20261223_001",
+    "total_records": 3
+  },
+  "appointments": [
+    {
+      "appointment_id": "APT10001",
+      "patient": {
+        "patient_id": "PAT1001",
+        "date_of_birth": "1985-04-12",
+        "gender": "Female",
+        "postcode": "PO1 1AA"
+      },
+      "appointment_details": {
+        "appointment_date": "2026-12-20",
+        "appointment_time": "09:30:00",
+        "department": "Cardiology",
+        "appointment_type": "Outpatient",
+        "status": "Completed",
+        "duration_minutes": 30
+      },
+      "clinical_information": {
+        "referral_required": true,
+        "referral_date": "2026-10-15",
+        "priority": "Routine"
+      },
+      "audit": {
+        "created_at": "2026-10-15T10:30:00Z",
+        "updated_at": "2026-12-20T10:00:00Z",
+        "record_version":1
+      }
+    },
+    {
+      "appointment_id": "APT10002",
+      "patient": {
+        "patient_id": "PAT1002",
+        "date_of_birth": "1992-08-25",
+        "gender": "Male",
+        "postcode": "PO5 2AB"
+      },
+      "appointment_details": {
+        "appointment_date": "2026-12-22",
+        "appointment_time": "11:00:00",
+        "department": "Orthopaedics",
+        "appointment_type": "Outpatient",
+        "status": "Unattended",
+        "duration_minutes": 45
+      },
+      "clinical_information": {
+        "referral_required": true,
+        "referral_date": "2026-11-01",
+        "priority": "Urgent"
+      },
+      "audit": {
+        "created_at": "2026-11-01T09:00:00Z",
+        "updated_at": "2026-12-22T08:15:00Z",
+        "record_version": 2
+      }
+    },
+    {
+      "appointment_id": "APT10003",
+      "patient": {
+        "patient_id": "PAT1002",
+        "date_of_birth": "1978-02-10",
+        "gender": "Female",
+        "postcode": "PO3 6XY"
+      },
+      "appointment_details": {
+        "appointment_date": "2026-12-30",
+        "appointment_time": "14:00:00",
+        "department": "Neurology",
+        "appointment_type": "Follow-up",
+        "status": "Schedulled",
+        "duration_minutes": 20
+      },
+      "clinical_information": {
+        "referral_required": false,
+        "referral_date": null,
+        "priority": "Routine"
+      },
+      "audit": {
+        "created_at": "2026-12-21T12:00:00Z",
+        "updated_at": "2026-12-21T12:00:00Z",
+        "record_version": 1
+      }
+    },
+     {
+      "appointment_id": "APT10004",
+      "patient": {
+        "patient_id": "PAT1001",
+        "date_of_birth": "1978-02-10",
+        "gender": "Female",
+        "postcode": "PO3 6XY"
+      },
+      "appointment_details": {
+        "appointment_date": "2026-12-31",
+        "appointment_time": "14:00:00",
+        "department": "Neurology",
+        "appointment_type": "Follow-up",
+        "status": "cancelled",
+        "duration_minutes": 40
+      },
+      "clinical_information": {
+        "referral_required": false,
+        "referral_date": null,
+        "priority": "Routine"
+      },
+      "audit": {
+        "created_at": "2026-12-28T12:00:00Z",
+        "updated_at": "2026-12-28T12:00:00Z",
+        "record_version": 1
+      }
+    },
+    {
+      "appointment_id": "APT10005",
+      "patient": {
+        "patient_id": "PAT1003",
+        "date_of_birth": "1969-04-12",
+        "gender": "rather not to say",
+        "postcode": "PO6 1AA"
+      },
+      "appointment_details": {
+        "appointment_date": "2026-12-20",
+        "appointment_time": "09:30:00",
+        "department": "Cardiology",
+        "appointment_type": "Follow-up",
+        "status": "Unatended",
+        "duration_minutes": 30
+      },
+      "clinical_information": {
+        "referral_required": true,
+        "referral_date": "2026-12-15",
+        "priority": "Routine"
+      },
+      "audit": {
+        "created_at": "2026-12-01T10:30:00Z",
+        "updated_at": "2026-12-20T10:00:00Z",
+        "record_version":1
+      }
+    }
+  ]
+}
